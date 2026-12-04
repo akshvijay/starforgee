@@ -84,6 +84,7 @@ export function Hero({ ready }) {
           </motion.div>
           <motion.div className="cta" {...fade(d + 1.8)}>
             <Magnetic><a className="btn" href={CONFIG.registerUrl} target="_blank" rel="noopener">Register on Unstop →</a></Magnetic>
+            <Magnetic><a className="btn btn-ghost" href="#results">View Results →</a></Magnetic>
             <Magnetic><a className="btn btn-ghost" href={CONFIG.brochureUrl} download>Download brochure</a></Magnetic>
           </motion.div>
           <motion.p className="deadline" {...fade(d + 1.9)}>Registrations close 20 Nov, 11:59 PM IST &middot; Every team must include at least one girl</motion.p>
@@ -200,6 +201,58 @@ export function Screening() {
         </Reveal>
       </div>
     </Section>
+  )
+}
+
+/* ---------- RESULTS ---------- */
+export function Results() {
+  const groups = [
+    ['hw', 'Hardware Track'],
+    ['sw', 'Software Track']
+  ]
+  return (
+    <Section id="results" eyebrow="Round 1 · Shortlisted teams" title="Results">
+      {groups.map(([key, label]) => (
+        <div key={key} className="res-group">
+          <h3 className="res-heading" data-t={key}>{label}</h3>
+          <div className="res-grid">
+            {CONFIG.results[key].map((r, i) => (
+              <div key={`${key}-${i}-${r.team}`} className="glass res-block" data-t={key}>
+                <span className="num">{r.code}</span>
+                <strong className="res-team">{r.team}</strong>
+                {r.leader && <span className="res-leader">{r.leader}</span>}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </Section>
+  )
+}
+
+export function ResultNotification({ onDismiss }) {
+  const goToResults = () => {
+    document.getElementById('results')?.scrollIntoView({ behavior: 'smooth' })
+    onDismiss()
+  }
+  return (
+    <motion.div
+      className="result-toast glass"
+      role="status"
+      initial={{ opacity: 0, y: 24, scale: 0.96 }}
+      animate={{ opacity: 1, y: 0, scale: 1 }}
+      exit={{ opacity: 0, y: 16, scale: 0.96 }}
+      transition={{ duration: 0.35, ease: [0.2, 0.7, 0.2, 1] }}
+    >
+      <button type="button" className="result-toast-body" onClick={goToResults}>
+        <span className="result-toast-dot" aria-hidden="true" />
+        <span className="result-toast-text">
+          <strong>Round 1 Results Out</strong>
+          <span>Click to view shortlisted teams &rarr;</span>
+        </span>
+      </button>
+      <button type="button" className="result-toast-close" onClick={onDismiss} aria-label="Dismiss notification">&times;</button>
+    </motion.div>
   )
 }
 
@@ -411,7 +464,7 @@ export function Nav({ ready }) {
   const [open, setOpen] = useState(false)
   const { scrollY, scrollYProgress } = useScroll()
   useMotionValueEvent(scrollY, 'change', v => { setHidden(v > (scrollY.getPrevious() ?? 0) && v > 200) })
-  const links = ['about', 'tracks', 'problems', 'prizes', 'timeline', 'faq', 'contact']
+  const links = ['about', 'tracks', 'results', 'problems', 'prizes', 'timeline', 'faq', 'contact']
   return (
     <>
       <motion.div className="progress" style={{ scaleX: scrollYProgress }} />

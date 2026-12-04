@@ -176,5 +176,53 @@ export const CONFIG = {
     ["What do winners get?", "Overall Winner ₹25,000, Hardware Track Winner ₹15,000, Software Track Winner ₹15,000 and Best Innovation ₹10,000, plus space-themed merchandise, certification and sponsor learning credits."],
     ["Will participants receive certificates?", "Yes. Every participant gets a participation certificate."]
   ],
-  organiserClub: "StarForge Organising Committee"
+  organiserClub: "StarForge Organising Committee",
+
+  // Shortlisted teams for Round 1 Results (Hardware = red blocks, Software = blue blocks)
+  results: {
+    hw: [
+      { team: "Nex4", leader: "Ankan Ghosh", code: "HW-4" },
+      { team: "Quantum queens", leader: "Lekhana P", code: "HW-2" },
+      { team: "Raptors", leader: "Divya S", code: "HW-1" },
+      { team: "Shivajinagar sup", leader: "Syed Mustafa", code: "HW-2" },
+      { team: "Starbyte", leader: "GIRIJESH SATH", code: "HW-5" },
+      { team: "Taurus", leader: "Sanjana B", code: "HW-4" },
+      { team: "Team Levana", leader: "Mohammed Shei", code: "HW-1" },
+      { team: "Team Nakshatra", leader: "Shashank P Rao", code: "HW-5" },
+      { team: "Kyber Crew", leader: "Jithu Thulasidhar", code: "HW-5" },
+      { team: "LogicNova", leader: "Adithya S P", code: "HWO" },
+      { team: "Orbitronix", leader: "Viraj Patil", code: "HW-4" },
+      { team: "Project Hail Mary", leader: "Mayur Nagoji", code: "HW-4" },
+      { team: "Sovereign", leader: "Dushyant Vasup", code: "HW-3" },
+      { team: "SyMbioTe", leader: "Thulasi S S", code: "HWO" },
+      { team: "Techtonics", leader: "Akshaya Sreleka", code: "HW-1" },
+      { team: "Wire jammers", leader: "Abhay Krishna G", code: "HW-3" },
+      { team: "Zero Drill", leader: "Pruthvik S", code: "HW-3" },
+      { team: "Atheena", leader: "Bhargav S Raj", code: "HW-1" },
+      { team: "Atom", leader: "S G Darshan", code: "HWO" }
+    ],
+    sw: [
+      { team: "Runtime error", code: "SW" },
+      { team: "NexGen Minds", code: "SW" },
+      { team: "Kepler Collective", code: "SW" },
+      { team: "Flare Play", code: "SW" },
+      { team: "Code geass", code: "SW" },
+      { team: "vincitore", code: "SW" },
+      { team: "Fresh bits", code: "SW" },
+      { team: "Triton X", code: "SW" },
+      { team: "Astravex", code: "SW" },
+      { team: "Mythical Warriors Forged Through Kaos (MWFTK)", code: "SW" },
+      { team: "Neural Knights", code: "SW" },
+      { team: "NINFINIX", code: "SW" },
+      { team: "VYOMNETRA", code: "SW" },
+      { team: "Synergy", code: "SW" },
+      { team: "QuartetOps", code: "SW" },
+      { team: "Innovision", code: "SWO" },
+      { team: "Guardians of the Gulf", code: "SWO" },
+      { team: "NexGen Creators", code: "SWO" },
+      { team: "COSMOS", code: "SWO" },
+      { team: "Tri-Netra", code: "SWO" },
+      { team: "CELESTIAL", code: "SWO" }
+    ]
+  }
 }

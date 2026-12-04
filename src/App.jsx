@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { bindInput } from './scroll'
 import { Flybys } from './Chibi'
 import { Logo } from './ui'
-import { Nav, Hud, Hero, Marquee, Crawl, Facts, Tracks, Screening, Problems, GameSection, Prizes, Timeline, Organisers, FAQ, Footer } from './sections'
+import { Nav, Hud, Hero, Marquee, Crawl, Facts, Tracks, Screening, Results, ResultNotification, Problems, GameSection, Prizes, Timeline, Organisers, FAQ, Footer } from './sections'
 
 const Scene = lazy(() => import('./Scene'))
 
@@ -54,6 +54,7 @@ function Loader({ onDone }) {
 
 export default function App() {
   const [ready, setReady] = useState(() => location.search.includes('skip'))
+  const [showNotif, setShowNotif] = useState(true)
   useEffect(bindInput, [])
   useEffect(() => { if (ready && location.hash) setTimeout(() => document.querySelector(location.hash)?.scrollIntoView(), 100) }, [ready])
   useEffect(() => { document.body.style.overflow = ready ? '' : 'hidden' }, [ready])
@@ -65,6 +66,7 @@ export default function App() {
       <AnimatePresence>{!ready && <Loader onDone={() => setReady(true)} />}</AnimatePresence>
       <Nav ready={ready} />
       <Hud />
+      <AnimatePresence>{ready && showNotif && <ResultNotification onDismiss={() => setShowNotif(false)} />}</AnimatePresence>
       <main>
         <Hero ready={ready} />
         <Marquee />
@@ -72,6 +74,7 @@ export default function App() {
         <Facts />
         <Tracks />
         <Screening />
+        <Results />
         <Problems />
         <GameSection />
         <Prizes />
