@@ -218,8 +218,10 @@ export function Results() {
           <div className="res-grid">
             {CONFIG.results[key].map((r, i) => (
               <div key={`${key}-${i}-${r.team}`} className="glass res-block" data-t={key}>
-                <span className="num">{r.code}</span>
-                <strong className="res-team">{r.team}</strong>
+                <div className="res-head">
+                  <strong className="res-team">{r.team}</strong>
+                  <span className="num">{r.code}</span>
+                </div>
                 {r.leader && <span className="res-leader">{r.leader}</span>}
               </div>
             ))}
