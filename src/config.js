@@ -202,7 +202,7 @@ export const CONFIG = {
       { team: "Atom", leader: "S G Darshan", code: "HWO" }
     ],
     sw: [
-      { team: "Runtime error", leader: "Preethi sri S", code: "SW-1" },
+      { team: "CYBERPUNK", leader: "Shrihari K", code: "SW-1" },
       { team: "NexGen Minds", leader: "Jeevitha R", code: "SW-1" },
       { team: "Kepler Collective", leader: "Mohith Gowda R", code: "SW-1" },
       { team: "Flare Play", leader: "Neha Reddy", code: "SW-2" },
