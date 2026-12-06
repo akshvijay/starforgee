@@ -18,7 +18,7 @@ export function Section({ id, eyebrow, title, color, children }) {
   return (
     <section id={id} className="sec">
       <div className="sec-head">
-        <span className="eyebrow">{eyebrow}</span>
+        {eyebrow && <span className="eyebrow">{eyebrow}</span>}
         <h2><SplitText text={title} /></h2>
         <Saber color={color} />
       </div>
@@ -374,6 +374,18 @@ export function Timeline() {
   )
 }
 
+/* ---------- EVENT INFO ---------- */
+export function EventInfo() {
+  return (
+    <Section id="event-info" title="Event Info">
+      <dl className="glass card center">
+        <dt className="icon">Venue</dt>
+        <dd className="lead">BMSIT</dd>
+      </dl>
+    </Section>
+  )
+}
+
 /* ---------- ORGANISERS ---------- */
 const LOGOS = [
   ['bmsit',          'BMS Institute of Technology & Management',              'png'],
@@ -466,7 +478,7 @@ export function Nav({ ready }) {
   const [open, setOpen] = useState(false)
   const { scrollY, scrollYProgress } = useScroll()
   useMotionValueEvent(scrollY, 'change', v => { setHidden(v > (scrollY.getPrevious() ?? 0) && v > 200) })
-  const links = ['about', 'tracks', 'results', 'problems', 'prizes', 'timeline', 'faq', 'contact']
+  const links = ['about', 'tracks', 'results', 'problems', 'prizes', 'timeline', 'event-info', 'faq', 'contact']
   return (
     <>
       <motion.div className="progress" style={{ scaleX: scrollYProgress }} />
@@ -474,7 +486,7 @@ export function Nav({ ready }) {
         <a href="#home" className="logo" aria-label="StarForge home"><Logo style={{ '--S': '92px' }} /></a>
         <button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? '✕' : '☰'}</button>
         <nav className={open ? 'open' : ''} onClick={() => setOpen(false)}>
-          {links.map(l => <a key={l} href={'#' + l}>{l}</a>)}
+          {links.map(l => <a key={l} href={'#' + l}>{l.replaceAll('-', ' ')}</a>)}
           <a className="btn btn-sm" href={CONFIG.registerUrl} target="_blank" rel="noopener">Register</a>
         </nav>
       </motion.header>
