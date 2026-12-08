@@ -457,7 +457,7 @@ export function EventInfo() {
 export function AICreditsPartner() {
   return (
     <Section id="ai-credits-partner" title="AI CREDITS PARTNER">
-      <div className="glass card center">
+      <div className="glass card center partner-card">
         <img
           className="partner-logo"
           src="/logos/adaption.png"

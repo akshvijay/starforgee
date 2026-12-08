@@ -60,6 +60,7 @@ h3{font-size:1.2rem;font-weight:600;margin-bottom:8px}
 .event-instructions ul{display:grid;gap:6px;padding-inline-start:1.25rem}
 .event-agenda-closing{display:grid;gap:4px;color:var(--muted)}
 .event-agenda-closing strong{color:var(--text)}
+.card.partner-card{max-width:454px;margin-inline:auto;padding:16px}
 .partner-logo{display:block;width:100%;max-width:420px;height:auto;border-radius:6px}
 .icon{font-family:var(--display);font-size:.85rem;font-weight:500;color:var(--accent);letter-spacing:.1em;margin-bottom:10px;display:block}
 .note{margin-top:24px;padding:14px 18px;border-left:2px solid var(--accent);background:var(--panel);border-radius:0 6px 6px 0;color:#d7d6d0}
