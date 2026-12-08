@@ -405,7 +405,7 @@ function EventAgenda() {
         <h4>Important Instructions</h4>
         <ul>{instructions.map(instruction => <li key={instruction}>{instruction}</li>)}</ul>
       </div>
-      <div className="event-agenda-closing">
+      <div className="event-agenda-closing center">
         <p>We wish all participating teams the very best!</p>
         <p><strong>Innovate. Build. Explore. Beyond Earth.</strong></p>
       </div>
