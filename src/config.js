@@ -1,11 +1,48 @@
 // ===== EDIT ME: all event details live here =====
 export const CONFIG = {
-  eventStart: "2026-12-12T08:00:00+05:30", // Day 1 - build begins, 08:00 AM IST
+  eventStart: "2026-12-12T10:00:00+05:30", // Official hackathon kick-off
   venue: {
     name: "BMS Institute of Technology & Management",
     address: "Avalahalli, Doddaballapur Main Road, Yelahanka, Bengaluru 560119",
     mapUrl: "https://maps.app.goo.gl/NowenYAux9icWU6e7",
     mapEmbedUrl: "https://www.google.com/maps?q=BMS+Institute+of+Technology+and+Management+Yelahanka+Bengaluru&output=embed"
+  },
+  eventDetails: {
+    days: [
+      {
+        label: "Day 1 – Saturday, 12 December 2026",
+        activities: [
+          ["8:30 AM – 9:30 AM", "Participant Registration & Check-in"],
+          ["9:30 AM – 10:00 AM", "Inauguration Ceremony"],
+          ["10:00 AM", "Official Hackathon Kick-off"],
+          ["10:00 AM onwards", "Problem Statement Introduction & Development Begins"],
+          ["12:30 PM – 1:30 PM", "Lunch Break"],
+          ["5:00 PM", "Evening Snacks"],
+          ["9:00 PM", "Dinner"],
+          ["10:30 PM – 11:30 PM", "Scheduled Hackathon Break"],
+          ["11:30 PM onwards", "Return to Lab & Development Continues"],
+          ["12:00 AM (13 Dec)", "Midnight Mentoring & Doubt-Solving Session"]
+        ]
+      },
+      {
+        label: "Day 2 – Sunday, 13 December 2026",
+        activities: [
+          ["8:00 AM – 9:00 AM", "Breakfast"],
+          ["11:00 AM", "Hackathon Submission Deadline & Development Ends"],
+          ["11:00 AM onwards", "Project Evaluation & Judging"],
+          ["12:30 PM – 1:30 PM", "Lunch Break"],
+          ["2:30 PM", "Evaluation Concludes"],
+          ["3:00 PM – 4:00 PM", "Prize Distribution & Valedictory Ceremony"]
+        ]
+      }
+    ],
+    instructions: [
+      "Participants must complete registration before the inauguration.",
+      "Teams must adhere to the announced submission deadline.",
+      "All participants must follow the hackathon rules and guidelines.",
+      "Participants must coordinate with volunteers for meals, breaks and other event-related arrangements.",
+      "Teams must remain available during the evaluation process."
+    ]
   },
   registerUrl: "https://unstop.com/o/qhl7WSP?lb=uses5hnA&utm_medium=Share&utm_source=aerosele58679&utm_campaign=Online_coding_challenge",
   brochureUrl: "https://drive.google.com/uc?export=download&id=1Q8Flm38l5iXsJ79w1uD08-Nz11xqlFIq",
@@ -168,8 +205,8 @@ export const CONFIG = {
     { when: "1 Nov", title: "Registrations & Round 1 open", desc: "Free registration on Unstop. Submit your abstract and pitch deck." },
     { when: "27th Nov · 11:59 PM IST", title: "Registration and submission deadline", desc: "Last day to register and upload your PPT, PPTX or PDF. Late or emailed entries are not accepted." },
     { when: "After 27th Nov", title: "Screening and shortlist", desc: "The technical committee reviews every deck and picks the teams for the offline finale." },
-    { when: "12 Dec · 8:00 AM IST", title: "Hackathon begins (Day 1)", desc: "24-hour build at BMSIT&M with mentoring and mini-games." },
-    { when: "13 Dec · 3:30 PM IST", title: "Demos & closing (Day 2)", desc: "Live demos to a panel of industry experts, then prizes and closing." }
+    { when: "12 Dec · 10:00 AM IST", title: "Hackathon begins (Day 1)", desc: "24-hour build at BMSIT&M with mentoring and mini-games." },
+    { when: "13 Dec · 11:00 AM IST", title: "Evaluation & closing (Day 2)", desc: "Teams submit their projects for judging. Prize distribution and the valedictory ceremony run from 3:00 to 4:00 PM." }
   ],
 
   faq: [

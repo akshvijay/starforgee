@@ -375,6 +375,44 @@ export function Timeline() {
 }
 
 /* ---------- EVENT INFO ---------- */
+function EventAgenda() {
+  const { days, instructions } = CONFIG.eventDetails
+
+  return (
+    <section id="event-details" className="event-agenda" aria-labelledby="event-agenda-heading">
+      <header>
+        <h3 id="event-agenda-heading">Details</h3>
+        <p className="muted">STARFORGE 2026 · 24-Hour National-Level Space-Domain Hackathon</p>
+      </header>
+      <div className="grid two event-schedule">
+        {days.map(({ label, activities }) => (
+          <div key={label} className="glass card event-schedule-card">
+            <table>
+              <caption>{label}</caption>
+              <thead>
+                <tr><th scope="col">Time (IST)</th><th scope="col">Activity</th></tr>
+              </thead>
+              <tbody>
+                {activities.map(([time, activity]) => (
+                  <tr key={activity}><td>{time}</td><td>{activity}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ))}
+      </div>
+      <div className="glass card event-instructions">
+        <h4>Important Instructions</h4>
+        <ul>{instructions.map(instruction => <li key={instruction}>{instruction}</li>)}</ul>
+      </div>
+      <div className="event-agenda-closing">
+        <p>We wish all participating teams the very best!</p>
+        <p><strong>Innovate. Build. Explore. Beyond Earth.</strong></p>
+      </div>
+    </section>
+  )
+}
+
 export function EventInfo() {
   const { venue } = CONFIG
 
@@ -410,6 +448,7 @@ export function EventInfo() {
           />
         </section>
       </div>
+      <EventAgenda />
     </Section>
   )
 }
