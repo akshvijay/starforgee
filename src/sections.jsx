@@ -390,6 +390,24 @@ export function EventInfo() {
   )
 }
 
+/* ---------- AI CREDITS PARTNER ---------- */
+export function AICreditsPartner() {
+  return (
+    <Section id="ai-credits-partner" title="AI CREDITS PARTNER">
+      <div className="glass card center">
+        <img
+          className="partner-logo"
+          src="/logos/adaption.png"
+          alt="Adaption"
+          width={1347}
+          height={462}
+          loading="lazy"
+        />
+      </div>
+    </Section>
+  )
+}
+
 /* ---------- ORGANISERS ---------- */
 const LOGOS = [
   ['bmsit',          'BMS Institute of Technology & Management',              'png'],

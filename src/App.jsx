@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { bindInput } from './scroll'
 import { Flybys } from './Chibi'
 import { Logo } from './ui'
-import { Nav, Hud, Hero, Marquee, Crawl, Facts, Tracks, Screening, Results, ResultNotification, Problems, GameSection, Prizes, Timeline, EventInfo, Organisers, FAQ, Footer } from './sections'
+import { Nav, Hud, Hero, Marquee, Crawl, Facts, Tracks, Screening, Results, ResultNotification, Problems, GameSection, Prizes, Timeline, EventInfo, AICreditsPartner, Organisers, FAQ, Footer } from './sections'
 
 const Scene = lazy(() => import('./Scene'))
 
@@ -80,6 +80,7 @@ export default function App() {
         <Prizes />
         <Timeline />
         <EventInfo />
+        <AICreditsPartner />
         <Organisers />
         <FAQ />
       </main>
