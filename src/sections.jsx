@@ -381,7 +381,9 @@ export function EventInfo() {
       <dl className="glass card center">
         <dt className="icon">Venue</dt>
         <dd className="lead">
-          <a href="https://maps.app.goo.gl/NowenYAux9icWU6e7" target="_blank" rel="noopener" aria-label="BMSIT on Google Maps">BMSIT</a>
+          <a href="https://maps.app.goo.gl/NowenYAux9icWU6e7" target="_blank" rel="noopener">
+            BMSIT (click to get the direction)
+          </a>
         </dd>
       </dl>
     </Section>
