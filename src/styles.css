@@ -35,6 +35,15 @@ h3{font-size:1.2rem;font-weight:600;margin-bottom:8px}
 .tilt:hover{border-color:rgba(255,255,255,.35)}
 .card{padding:28px}
 .card.center{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.grid.two.event-layout{align-items:stretch}
+.event-layout .card{display:grid;align-content:start;gap:16px;min-width:0}
+.event-layout h3{margin:0;font-size:1.5rem}
+.event-details dl>div{border-top:1px solid var(--line);padding:14px 0}
+.event-details dt{margin-bottom:4px;color:var(--blue);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.event-details dd{font-size:1.1rem;font-weight:600}
+.event-details dd .muted{display:block;margin-top:4px;font-weight:400}
+.event-map-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.event-map iframe{display:block;width:100%;height:240px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
 .partner-logo{display:block;width:100%;max-width:420px;height:auto;border-radius:6px}
 .icon{font-family:var(--display);font-size:.85rem;font-weight:500;color:var(--accent);letter-spacing:.1em;margin-bottom:10px;display:block}
 .note{margin-top:24px;padding:14px 18px;border-left:2px solid var(--accent);background:var(--panel);border-radius:0 6px 6px 0;color:#d7d6d0}

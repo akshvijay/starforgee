@@ -1,6 +1,12 @@
 // ===== EDIT ME: all event details live here =====
 export const CONFIG = {
   eventStart: "2026-12-12T08:00:00+05:30", // Day 1 - build begins, 08:00 AM IST
+  venue: {
+    name: "BMS Institute of Technology & Management",
+    address: "Avalahalli, Doddaballapur Main Road, Yelahanka, Bengaluru 560119",
+    mapUrl: "https://maps.app.goo.gl/NowenYAux9icWU6e7",
+    mapEmbedUrl: "https://www.google.com/maps?q=BMS+Institute+of+Technology+and+Management+Yelahanka+Bengaluru&output=embed"
+  },
   registerUrl: "https://unstop.com/o/qhl7WSP?lb=uses5hnA&utm_medium=Share&utm_source=aerosele58679&utm_campaign=Online_coding_challenge",
   brochureUrl: "https://drive.google.com/uc?export=download&id=1Q8Flm38l5iXsJ79w1uD08-Nz11xqlFIq",
   pptTemplateUrl: "/STARFORGE_TEMPLATE.pptx",

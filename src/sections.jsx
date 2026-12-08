@@ -376,16 +376,40 @@ export function Timeline() {
 
 /* ---------- EVENT INFO ---------- */
 export function EventInfo() {
+  const { venue } = CONFIG
+
   return (
     <Section id="event-info" title="Event Info">
-      <dl className="glass card center">
-        <dt className="icon">Venue</dt>
-        <dd className="lead">
-          <a href="https://maps.app.goo.gl/NowenYAux9icWU6e7" target="_blank" rel="noopener">
-            BMSIT (click to get the direction)
-          </a>
-        </dd>
-      </dl>
+      <div className="grid two event-layout">
+        <section className="glass card event-details" aria-labelledby="event-details-heading">
+          <h3 id="event-details-heading">Date &amp; Venue</h3>
+          <dl>
+            <div>
+              <dt>Date</dt>
+              <dd><time dateTime="2026-12-12">12</time>–<time dateTime="2026-12-13">13 December 2026</time></dd>
+            </div>
+            <div>
+              <dt>Venue</dt>
+              <dd>
+                {venue.name}
+                <span className="muted">{venue.address}</span>
+              </dd>
+            </div>
+          </dl>
+        </section>
+        <section className="glass card event-map" aria-labelledby="event-map-heading">
+          <div className="event-map-head">
+            <h3 id="event-map-heading">Map</h3>
+            <a className="btn btn-sm btn-ghost" href={venue.mapUrl} target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+          <iframe
+            title={`Map of ${venue.name}`}
+            src={venue.mapEmbedUrl}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </section>
+      </div>
     </Section>
   )
 }
@@ -482,12 +506,12 @@ export function Footer() {
         </Reveal>
         <Reveal delay={0.2}>
           <h4>Location</h4>
-          <p>BMS Institute of Technology &amp; Management, Avalahalli, Doddaballapur Main Road, Yelahanka, Bengaluru 560119</p>
+          <p>{CONFIG.venue.name}, {CONFIG.venue.address}</p>
         </Reveal>
       </div>
       <Reveal>
         <iframe className="map" title="BMSIT&M location" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=BMS+Institute+of+Technology+and+Management+Yelahanka+Bengaluru&output=embed" />
+          src={CONFIG.venue.mapEmbedUrl} />
       </Reveal>
       <p className="copy">© 2026 StarForge · BMSIT&amp;M<br />Unofficial fan-made tribute. Star Wars and its characters are trademarks of Lucasfilm Ltd. / Disney. Not affiliated with or endorsed by them.</p>
     </footer>
